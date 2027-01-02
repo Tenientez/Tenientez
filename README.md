@@ -29,6 +29,7 @@ Además: Wolfram Mathematica (FeynCalc)
 
 | Año | Evento | Participación |
 | :--- | :--- | :--- |
+| **2026** | XVI Latin-American Symposium on High-Energy Physics (SILAFAE) | Autoría y presentación de cartel científico. |
 | **2026** | Reunión Anual de la División de Partículas y Campos (RADPyC)  | Autoría y presentación de de cartel científico. |
 | **2025** | Congreso Nacional de Física | Presentación de avances metodológicos. |
 | **2024** | XV Latin-American Symposium on High-Energy Physics (SILAFAE) | Autoría y presentación de cartel científico. |
